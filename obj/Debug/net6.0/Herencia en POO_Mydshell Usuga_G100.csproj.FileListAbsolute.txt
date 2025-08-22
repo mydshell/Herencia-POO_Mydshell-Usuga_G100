@@ -1,0 +1,14 @@
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/bin/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/bin/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.deps.json
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/bin/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.runtimeconfig.json
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/bin/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.dll
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/bin/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.pdb
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia en POO_Mydshell Usuga_G100.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia en POO_Mydshell Usuga_G100.AssemblyInfoInputs.cache
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia en POO_Mydshell Usuga_G100.AssemblyInfo.cs
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia en POO_Mydshell Usuga_G100.csproj.CoreCompileInputs.cache
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.dll
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/refint/Herencia_en_POO_Mydshell_Usuga_G100.dll
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia_en_POO_Mydshell_Usuga_G100.pdb
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/Herencia en POO_Mydshell Usuga_G100.genruntimeconfig.cache
+/Users/macheight/Herramientas de programacion II/Herencia en POO_Mydshell Usuga_G100/obj/Debug/net6.0/ref/Herencia_en_POO_Mydshell_Usuga_G100.dll
